@@ -21,7 +21,7 @@ Previously focused on enterprise Java and AWS certification (Solutions Architect
 
 ## Featured Projects
 
-### [Binder](https://github.com/msjackiebrown/binder) — Personal RAG Application
+### Binder — Personal RAG Application *(in development — repository coming soon)*
 A local-first RAG application designed to run entirely on consumer hardware. Users ingest their own documents (PDFs, Markdown), store knowledge locally via vector embeddings, and chat with them using open-weight models. No cloud dependencies; data never leaves the local network.
 *Tech: Python, LangChain, ChromaDB, Ollama, FastAPI*
 
